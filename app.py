@@ -125,6 +125,122 @@ h2, h3 { font-family: Manrope,sans-serif !important; }
     color: #17365D !important;
 }
 
+/* ===== DARK NAVY GRADIENT THEME ===== */
+
+/* Main application background */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(
+        135deg,
+        #080D1C 0%,
+        #101B35 45%,
+        #172B50 100%
+    ) !important;
+    color: #FFFFFF !important;
+}
+
+/* Main content */
+[data-testid="stMain"] {
+    background: transparent !important;
+}
+
+[data-testid="stMain"] * {
+    color: #F5F8FF;
+}
+
+/* Main headings */
+h1, h2, h3, h4 {
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+/* Paragraphs and descriptions */
+p, li, label,
+[data-testid="stMarkdownContainer"] {
+    color: #E2EAF8 !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #080D1C,
+        #142747
+    ) !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #172B50,
+        #223E68
+    ) !important;
+    border: 1px solid #385681 !important;
+    border-radius: 14px !important;
+    padding: 15px !important;
+}
+
+[data-testid="stMetric"] * {
+    color: #FFFFFF !important;
+}
+
+/* Data tables */
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    background: #14233F !important;
+    border: 1px solid #344B70 !important;
+    border-radius: 12px !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    background: #101B35 !important;
+    border-radius: 12px !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #FFFFFF !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #2456B3 !important;
+    color: #FFFFFF !important;
+}
+
+/* Buttons */
+.stButton button {
+    background: linear-gradient(
+        135deg,
+        #2456B3,
+        #3979D8
+    ) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 10px !important;
+}
+
+/* Inputs */
+input, textarea,
+[data-baseweb="select"] {
+    background-color: #172B50 !important;
+    color: #FFFFFF !important;
+}
+
+/* Captions */
+[data-testid="stCaptionContainer"] * {
+    color: #B9C9E3 !important;
+}
+
+/* Dividers */
+hr {
+    border-color: #385681 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
