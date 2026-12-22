@@ -241,6 +241,168 @@ hr {
     border-color: #385681 !important;
 }
 
+/* =====================================
+   PREMIUM NAVY DASHBOARD - FINAL FIX
+===================================== */
+
+/* Main background */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(
+        135deg,
+        #080D1C 0%,
+        #101B35 50%,
+        #172B50 100%
+    ) !important;
+}
+
+/* Force readable white typography */
+.stApp [data-testid="stMain"] p,
+.stApp [data-testid="stMain"] span,
+.stApp [data-testid="stMain"] label,
+.stApp [data-testid="stMain"] li,
+.stApp [data-testid="stMain"] h1,
+.stApp [data-testid="stMain"] h2,
+.stApp [data-testid="stMain"] h3,
+.stApp [data-testid="stMain"] h4,
+.stApp [data-testid="stMain"] strong,
+.stApp [data-testid="stMain"] b,
+.stApp [data-testid="stMarkdownContainer"] * {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+/* Professional headings */
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    color: #FFFFFF !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.4px;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #070B17,
+        #142747
+    ) !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+/* Premium metric cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        #1A3158,
+        #10213F
+    ) !important;
+    border: 1px solid #355783 !important;
+    border-radius: 16px !important;
+    padding: 18px !important;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.20) !important;
+}
+
+[data-testid="stMetric"] * {
+    color: #FFFFFF !important;
+}
+
+/* Tables */
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    background: #142440 !important;
+    border: 1px solid #385477 !important;
+    border-radius: 14px !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    background: #101B35 !important;
+    border-radius: 12px;
+    padding: 5px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #FFFFFF !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #2456B3 !important;
+    border-radius: 9px !important;
+}
+
+/* Buttons */
+.stButton button {
+    background: linear-gradient(
+        135deg,
+        #2456B3,
+        #3979D8
+    ) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #5289DD !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    transition: 0.2s ease;
+}
+
+.stButton button:hover {
+    background: #3979D8 !important;
+    border-color: #8DBBFF !important;
+}
+
+/* Inputs */
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background: #142440 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #42618B !important;
+}
+
+/* Select boxes */
+[data-baseweb="select"] * {
+    color: #FFFFFF !important;
+}
+
+/* Secondary descriptions */
+[data-testid="stCaptionContainer"] * {
+    color: #C3D1E5 !important;
+}
+
+/* Dividers */
+hr {
+    border-color: #344C70 !important;
+    opacity: 0.7;
+}
+
+/* Links */
+.stApp a {
+    color: #82B5FF !important;
+}
+
+/* Charts */
+.stApp svg text {
+    fill: #FFFFFF !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080D1C;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #42618B;
+    border-radius: 10px;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
