@@ -456,6 +456,64 @@ hr {
     color: #FFFFFF !important;
 }
 
+/* ===== REAL ESTATE CARDS - NAVY THEME ===== */
+
+/* Metric cards */
+.metric-card {
+    background: linear-gradient(135deg, #1B3155, #10213D) !important;
+    border: 1px solid #42618B !important;
+    border-radius: 16px !important;
+    box-shadow: 0 8px 22px rgba(0,0,0,.25) !important;
+}
+
+.metric-label,
+.metric-value {
+    color: #FFFFFF !important;
+}
+
+/* Section headings */
+.section-title {
+    color: #FFFFFF !important;
+}
+
+.section-sub {
+    color: #D2DDF0 !important;
+}
+
+/* Insight boxes */
+.insight {
+    background: linear-gradient(135deg, #173B59, #102B45) !important;
+    border-left: 4px solid #42B8C5 !important;
+    color: #FFFFFF !important;
+}
+
+.insight * {
+    color: #FFFFFF !important;
+}
+
+/* Notes */
+.note {
+    background: #263653 !important;
+    border: 1px solid #526B91 !important;
+    color: #FFFFFF !important;
+}
+
+.note * {
+    color: #FFFFFF !important;
+}
+
+/* Muted text */
+.small-muted {
+    color: #C4D2E7 !important;
+}
+
+/* All custom card text */
+.metric-card *,
+.insight *,
+.note * {
+    opacity: 1 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
