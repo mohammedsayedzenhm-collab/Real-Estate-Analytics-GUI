@@ -47,6 +47,58 @@ html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
 .small-muted { color: #75849a; font-size: .84rem; }
 h2, h3 { font-family: Manrope,sans-serif !important; }
 [data-testid="stDataFrame"] { border-radius: 12px; overflow: hidden; }
+
+/* GLOBAL TEXT VISIBILITY FIX */
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background-color: #F5F7FB !important;
+    color: #17263C !important;
+}
+
+[data-testid="stMain"] p,
+[data-testid="stMain"] span,
+[data-testid="stMain"] li,
+[data-testid="stMain"] label,
+[data-testid="stMain"] h1,
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3,
+[data-testid="stMain"] h4,
+[data-testid="stMarkdownContainer"],
+[data-testid="stMarkdownContainer"] * {
+    color: #17263C !important;
+    opacity: 1 !important;
+}
+
+.section-title {
+    color: #102A43 !important;
+}
+
+.section-sub {
+    color: #52657A !important;
+}
+
+.metric-label {
+    color: #52657A !important;
+}
+
+.metric-value {
+    color: #102A43 !important;
+}
+
+.insight {
+    color: #24465A !important;
+}
+
+.note {
+    color: #71551C !important;
+}
+
+[data-testid="stCaptionContainer"] * {
+    color: #52657A !important;
+    opacity: 1 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
