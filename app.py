@@ -99,6 +99,32 @@ h2, h3 { font-family: Manrope,sans-serif !important; }
     opacity: 1 !important;
 }
 
+
+/* FIX SIDEBAR COLORS */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] a,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] * {
+    color: #FFFFFF !important;
+}
+
+/* FIX DARK CARDS */
+[data-testid="stMetric"] *,
+.stMetric * {
+    color: #FFFFFF !important;
+}
+
+/* MAIN CONTENT HEADINGS */
+[data-testid="stMain"] h1,
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3 {
+    color: #17365D !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
