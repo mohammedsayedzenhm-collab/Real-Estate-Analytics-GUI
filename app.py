@@ -403,6 +403,59 @@ hr {
     border-radius: 10px;
 }
 
+/* ===== WHITE CARDS FIX ===== */
+
+/* Streamlit containers and cards */
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stMain"] [data-testid="stContainer"],
+[data-testid="stMain"] .stAlert {
+    background: linear-gradient(
+        145deg,
+        #172B50,
+        #101B35
+    ) !important;
+    border: 1px solid #385681 !important;
+    border-radius: 14px !important;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: #172B50 !important;
+    border: 1px solid #42618B !important;
+}
+
+/* Tables */
+[data-testid="stTable"],
+[data-testid="stDataFrame"] {
+    background: #142440 !important;
+}
+
+/* All text inside dark cards */
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"] *,
+[data-testid="stMain"] [data-testid="stMetric"] * {
+    color: #FFFFFF !important;
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background-color: #172B50 !important;
+    color: #FFFFFF !important;
+}
+
+/* Select dropdown */
+[data-baseweb="select"] > div {
+    background-color: #172B50 !important;
+    border-color: #42618B !important;
+}
+
+/* Radio and checkbox labels */
+.stRadio label,
+.stCheckbox label {
+    color: #FFFFFF !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
